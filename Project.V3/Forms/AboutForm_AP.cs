@@ -7,6 +7,7 @@ public sealed class AboutForm_AP : Form
     private Label labelAboutVersion_AP = null!;
     private Label labelAboutDescription_AP = null!;
     private Label labelAboutDeveloper_AP = null!;
+    private Label labelAboutSupervisor_AP = null!;
     private Label labelAboutTech_AP = null!;
     private Label labelAboutData_AP = null!;
     private Label labelAboutInitials_AP = null!;
@@ -29,16 +30,16 @@ public sealed class AboutForm_AP : Form
         var labelTitle = new Label
         {
             Name = "labelAboutTitle_AP",
-            Text = "АИС «Университет»",
+            Text = AppInfo_AP.ProductName,
             ForeColor = Color.White,
-            Font = ThemePalette_AP.CreateFont(20F, FontStyle.Bold),
+            Font = ThemePalette_AP.CreateFont(17F, FontStyle.Bold),
             AutoSize = true,
             Location = new Point(24, 18)
         };
         var labelSubtitle = new Label
         {
             Name = "labelAboutHeaderSubtitle_AP",
-            Text = "Desktop-приложение для учёта преподавателей, дисциплин, кафедр и аудиторий",
+            Text = AppInfo_AP.EnglishName + " · Desktop-приложение для учёта преподавателей, дисциплин, кафедр и аудиторий",
             ForeColor = Color.FromArgb(194, 214, 238),
             Font = ThemePalette_AP.CreateFont(9.5F),
             AutoSize = true,
@@ -67,24 +68,26 @@ public sealed class AboutForm_AP : Form
             Name = "tableLayoutAbout_AP",
             Dock = DockStyle.Fill,
             ColumnCount = 1,
-            RowCount = 8,
+            RowCount = 9,
             BackColor = Color.White,
             Padding = Padding.Empty
         };
         layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
-        for (var index = 0; index < 8; index++)
+        for (var index = 0; index < 9; index++)
         {
             layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         }
 
         labelAboutProduct_AP = CreateInfoLabel("labelAboutProduct_AP", "Наименование",
-            "Автоматизированная информационная система «Университет»");
+            AppInfo_AP.ProductNameWithBrand);
         labelAboutVersion_AP = CreateInfoLabel("labelAboutVersion_AP", "Версия и вариант",
-            "1.0.0 · Вариант 3 · Предметная область «Университет»");
+            "1.0.0 · Вариант 3 · " + AppInfo_AP.EnglishName);
         labelAboutDescription_AP = CreateInfoLabel("labelAboutDescription_AP", "Назначение",
             "Учёт преподавателей, учебных дисциплин, кафедр и аудиторий. Ввод, поиск, фильтрация, сортировка, статистика и диаграммы.");
         labelAboutDeveloper_AP = CreateInfoLabel("labelAboutDeveloper_AP", "Учебный проект",
             "Tyuiu.SprintAP.Sprint7 · проект Project.V3");
+        labelAboutSupervisor_AP = CreateInfoLabel("labelAboutSupervisor_AP", "Руководитель",
+            "Пряхина Елена Николаевна");
         labelAboutTech_AP = CreateInfoLabel("labelAboutTech_AP", "Технологии",
             ".NET 8 · Windows Forms · библиотека классов Project.V3.Lib · unit-тесты MSTest");
         labelAboutData_AP = CreateInfoLabel("labelAboutData_AP", "Хранение данных",
@@ -96,9 +99,10 @@ public sealed class AboutForm_AP : Form
         layout.Controls.Add(labelAboutVersion_AP, 0, 1);
         layout.Controls.Add(labelAboutDescription_AP, 0, 2);
         layout.Controls.Add(labelAboutDeveloper_AP, 0, 3);
-        layout.Controls.Add(labelAboutTech_AP, 0, 4);
-        layout.Controls.Add(labelAboutData_AP, 0, 5);
-        layout.Controls.Add(labelAboutInitials_AP, 0, 6);
+        layout.Controls.Add(labelAboutSupervisor_AP, 0, 4);
+        layout.Controls.Add(labelAboutTech_AP, 0, 5);
+        layout.Controls.Add(labelAboutData_AP, 0, 6);
+        layout.Controls.Add(labelAboutInitials_AP, 0, 7);
 
         var note = new Label
         {
@@ -109,7 +113,7 @@ public sealed class AboutForm_AP : Form
             AutoSize = true,
             Margin = new Padding(0, 12, 0, 0)
         };
-        layout.Controls.Add(note, 0, 7);
+        layout.Controls.Add(note, 0, 8);
         content.Controls.Add(layout);
 
         var footer = new Panel
@@ -145,7 +149,7 @@ public sealed class AboutForm_AP : Form
         AutoScaleDimensions = new SizeF(96F, 96F);
         AutoScaleMode = AutoScaleMode.Dpi;
         BackColor = ThemePalette_AP.WindowBackground;
-        ClientSize = new Size(680, 590);
+        ClientSize = new Size(680, 660);
         Controls.Add(body);
         Controls.Add(header);
         Font = ThemePalette_AP.CreateFont(9F);
@@ -155,7 +159,7 @@ public sealed class AboutForm_AP : Form
         Name = "AboutForm_AP";
         ShowInTaskbar = false;
         StartPosition = FormStartPosition.CenterParent;
-        Text = "О программе — АИС «Университет»";
+        Text = "О программе — " + AppInfo_AP.UniversityDisplayName;
         AcceptButton = buttonCloseAbout_AP;
         CancelButton = buttonCloseAbout_AP;
     }

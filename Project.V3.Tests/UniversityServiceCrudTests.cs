@@ -30,9 +30,9 @@ public sealed class UniversityServiceCrudTests
 
         var added = service.AddTeacher(teacher);
 
-        Assert.AreEqual(13, added.Number);
+        Assert.AreEqual(14, added.Number);
         Assert.AreEqual("Тестов Тест Тестович", added.FullName);
-        Assert.AreEqual(13, service.Teachers.Count);
+        Assert.AreEqual(14, service.Teachers.Count);
     }
 
     [TestMethod]
@@ -76,7 +76,7 @@ public sealed class UniversityServiceCrudTests
         service.UpdateDepartment(department with { Code = "IS" }, "CS");
 
         Assert.IsTrue(service.Teachers.All(teacher => teacher.DepartmentCode != "CS"));
-        Assert.AreEqual(5, service.Teachers.Count(teacher => teacher.DepartmentCode == "IS"));
+        Assert.AreEqual(6, service.Teachers.Count(teacher => teacher.DepartmentCode == "IS"));
     }
 
     [TestMethod]
@@ -134,7 +134,7 @@ public sealed class UniversityServiceCrudTests
 
         var department = service.Departments.Single(item => item.Code == "CS");
         Assert.IsNull(department.HeadTeacherNumber);
-        Assert.AreEqual(11, service.Teachers.Count);
+        Assert.AreEqual(12, service.Teachers.Count);
     }
 
     [TestMethod]
@@ -170,8 +170,8 @@ public sealed class UniversityServiceCrudTests
             var loaded = new UniversityService(new UniversityCsvRepository());
             loaded.Load(directory);
 
-            Assert.AreEqual(13, loaded.Teachers.Count);
-            Assert.AreEqual("Новый Преподаватель", loaded.Teachers.Single(item => item.Number == 13).FullName);
+            Assert.AreEqual(14, loaded.Teachers.Count);
+            Assert.AreEqual("Новый Преподаватель", loaded.Teachers.Single(item => item.Number == 14).FullName);
             Assert.AreEqual(Path.GetFullPath(directory), loaded.DataDirectory);
         }
         finally

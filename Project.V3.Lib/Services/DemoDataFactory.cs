@@ -109,6 +109,12 @@ public static class DemoDataFactory
                 Number = 12, FullName = "Захарова Анна Павловна",
                 Address = "г. Москва, ул. Юбилейная, д. 9, кв. 5", Position = "Преподаватель",
                 DepartmentCode = "ECON", SubjectCode = "ECON101", RoomNumber = "112"
+            },
+            new()
+            {
+                Number = 13, FullName = "Пряхина Елена Николаевна",
+                Address = "Адрес не указан", Position = "Профессор",
+                DepartmentCode = "CS", SubjectCode = "CS301", RoomNumber = "305"
             }
         }
     };

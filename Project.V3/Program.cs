@@ -15,7 +15,7 @@ internal static class Program
             LogException("UI thread exception", args.Exception);
             MessageBox.Show(
                 "Произошла непредвиденная ошибка:\n\n" + args.Exception.Message,
-                "АИС «Университет»",
+                "АИС «ТюмИУ» (Tyumen)",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Error);
         };
@@ -26,7 +26,7 @@ internal static class Program
                 LogException("Unhandled exception", exception);
                 MessageBox.Show(
                     "Критическая ошибка:\n\n" + exception.Message,
-                    "АИС «Университет»",
+                    "АИС «ТюмИУ» (Tyumen)",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
@@ -42,7 +42,7 @@ internal static class Program
             MessageBox.Show(
                 "Не удалось запустить приложение:\n\n" + exception.Message +
                 "\n\nПодробности записаны в файл:\n" + LogPath,
-                "АИС «Университет»",
+                "АИС «ТюмИУ» (Tyumen)",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Error);
             throw;

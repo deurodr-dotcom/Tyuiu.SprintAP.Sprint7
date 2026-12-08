@@ -35,7 +35,7 @@ public sealed class AnalyticsTests
     {
         var statistics = UniversityStatistics.Calculate(DemoDataFactory.Create());
 
-        Assert.AreEqual(12, statistics.TeacherCount);
+        Assert.AreEqual(13, statistics.TeacherCount);
         Assert.AreEqual(8, statistics.SubjectCount);
         Assert.AreEqual(4, statistics.DepartmentCount);
         Assert.AreEqual(8, statistics.RoomCount);
@@ -63,7 +63,7 @@ public sealed class AnalyticsTests
 
         Assert.AreEqual(4, series.Count);
         Assert.AreEqual("Кафедра информационных систем", series[0].Label);
-        Assert.AreEqual(5, series[0].Value, 0.001);
+        Assert.AreEqual(6, series[0].Value, 0.001);
     }
 
     [TestMethod]
@@ -85,7 +85,7 @@ public sealed class AnalyticsTests
             DemoDataFactory.Create(),
             ChartMetric.TeachersByPosition);
 
-        Assert.AreEqual(3, series.Single(point => point.Label == "Профессор").Value, 0.001);
+        Assert.AreEqual(4, series.Single(point => point.Label == "Профессор").Value, 0.001);
         Assert.AreEqual(4, series.Single(point => point.Label == "Доцент").Value, 0.001);
     }
 
