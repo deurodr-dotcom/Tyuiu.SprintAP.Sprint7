@@ -244,7 +244,7 @@ partial class MainForm_AP
         MinimumSize = new Size(1000, 660);
         Name = "MainForm_AP";
         StartPosition = FormStartPosition.CenterScreen;
-        Text = "АИС «Университет» — Tyuiu.SprintAP.Sprint7";
+        Text = AppInfo_AP.WindowTitle;
         WindowState = FormWindowState.Maximized;
 
         FormClosing += MainForm_AP_FormClosing;
@@ -422,7 +422,7 @@ partial class MainForm_AP
             "Обновить таблицы и справочники (F5)");
         toolStripSeparatorReports_AP = new ToolStripSeparator { Name = "toolStripSeparatorReports_AP" };
         toolStripButtonStatistics_AP = CreateToolStripButton("toolStripButtonStatistics_AP", "Статистика",
-            "Открыть сводную статистику по университету (Ctrl+1)");
+            "Открыть сводную статистику ТюмИУ (Ctrl+1)");
         toolStripButtonChart_AP = CreateToolStripButton("toolStripButtonChart_AP", "Диаграмма",
             "Открыть гистограмму распределения данных (Ctrl+2)");
         toolStripButtonGuide_AP = CreateToolStripButton("toolStripButtonGuide_AP", "Справка",
@@ -520,7 +520,7 @@ partial class MainForm_AP
         {
             Name = "labelHeaderTitle_AP",
             Dock = DockStyle.Fill,
-            Text = "АИС «Университет»",
+            Text = AppInfo_AP.ProductName,
             ForeColor = Color.White,
             Font = ThemePalette_AP.CreateFont(17F, FontStyle.Bold),
             TextAlign = ContentAlignment.BottomLeft,
@@ -531,7 +531,7 @@ partial class MainForm_AP
         {
             Name = "labelHeaderSubtitle_AP",
             Dock = DockStyle.Fill,
-            Text = "Преподаватели · дисциплины · кафедры · аудитории",
+            Text = AppInfo_AP.EnglishName + " · преподаватели · дисциплины · кафедры · аудитории",
             ForeColor = Color.FromArgb(194, 214, 238),
             Font = ThemePalette_AP.CreateFont(9F),
             TextAlign = ContentAlignment.TopLeft,

@@ -11,9 +11,9 @@
     <AssemblyName>Project.V3</AssemblyName>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <ApplicationDefaultFont>Segoe UI, 9pt</ApplicationDefaultFont>
-    <Product>АИС «Университет»</Product>
-    <AssemblyTitle>АИС «Университет»</AssemblyTitle>
-    <Description>Desktop-приложение для учёта преподавателей, дисциплин, кафедр и аудиторий.</Description>
+    <Product>АИС «Тюменский индустриальный университет» (Tyumen)</Product>
+    <AssemblyTitle>АИС «Тюменский индустриальный университет» (Tyumen)</AssemblyTitle>
+    <Description>АИС ТюмИУ (Tyumen): учёт преподавателей, дисциплин, кафедр и аудиторий.</Description>
     <Version>1.0.0</Version>
   </PropertyGroup>
 

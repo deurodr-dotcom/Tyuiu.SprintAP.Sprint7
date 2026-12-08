@@ -130,7 +130,7 @@ public sealed class ChartForm_AP : Form
             Name = "histogramChart_AP",
             Dock = DockStyle.Fill,
             BackColor = Color.White,
-            AccessibleName = "Гистограмма показателей университета"
+            AccessibleName = "Гистограмма показателей " + AppInfo_AP.UniversityShortName
         };
         toolTipChart_AP.SetToolTip(histogramChart_AP,
             "Наведите курсор на строку, чтобы увидеть точное значение. Значения также доступны в таблице справа.");
@@ -257,7 +257,7 @@ public sealed class ChartForm_AP : Form
         Name = "ChartForm_AP";
         ShowInTaskbar = false;
         StartPosition = FormStartPosition.CenterParent;
-        Text = "Диаграмма — АИС «Университет»";
+        Text = "Диаграмма — " + AppInfo_AP.UniversityDisplayName;
         CancelButton = buttonChartClose_AP;
         Shown += (_, _) => AdjustChartSplit();
     }
@@ -307,7 +307,7 @@ public sealed class ChartForm_AP : Form
         var title = new Label
         {
             Name = "labelChartTitle_AP",
-            Text = "Диаграмма показателей",
+            Text = "Диаграмма показателей · " + AppInfo_AP.UniversityShortName,
             ForeColor = Color.White,
             Font = ThemePalette_AP.CreateFont(18F, FontStyle.Bold),
             AutoSize = true,
@@ -316,7 +316,7 @@ public sealed class ChartForm_AP : Form
         var subtitle = new Label
         {
             Name = "labelChartSubtitle_AP",
-            Text = "Сравнение категорий по величине · сортировка по убыванию",
+            Text = "Сравнение категорий по величине · " + AppInfo_AP.EnglishName,
             ForeColor = Color.FromArgb(194, 214, 238),
             Font = ThemePalette_AP.CreateFont(9F),
             AutoSize = true,

@@ -1292,7 +1292,7 @@ public partial class MainForm_AP : Form
 
     private void UpdateWindowTitle()
     {
-        Text = "АИС «Университет» — Tyuiu.SprintAP.Sprint7" + (_isDirty ? " *" : string.Empty);
+        Text = AppInfo_AP.WindowTitle + (_isDirty ? " *" : string.Empty);
     }
 
     private void UpdateDataPath()

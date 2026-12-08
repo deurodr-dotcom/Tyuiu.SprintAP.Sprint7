@@ -37,7 +37,7 @@ public sealed class UserGuideForm_AP : Form
         var subtitle = new Label
         {
             Name = "labelGuideSubtitle_AP",
-            Text = "АИС «Университет»: работа с преподавателями, дисциплинами, кафедрами и аудиториями",
+            Text = AppInfo_AP.ProductNameWithBrand + ": работа с преподавателями, дисциплинами, кафедрами и аудиториями",
             ForeColor = Color.FromArgb(194, 214, 238),
             Font = ThemePalette_AP.CreateFont(9.5F),
             AutoSize = true,
@@ -129,7 +129,7 @@ public sealed class UserGuideForm_AP : Form
         Name = "UserGuideForm_AP";
         ShowInTaskbar = false;
         StartPosition = FormStartPosition.CenterParent;
-        Text = "Руководство пользователя — АИС «Университет»";
+        Text = "Руководство пользователя — " + AppInfo_AP.UniversityDisplayName;
         AcceptButton = buttonCloseGuide_AP;
         CancelButton = buttonCloseGuide_AP;
     }

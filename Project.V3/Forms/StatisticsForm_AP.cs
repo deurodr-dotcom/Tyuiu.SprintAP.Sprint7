@@ -206,7 +206,7 @@ public sealed class StatisticsForm_AP : Form
         Name = "StatisticsForm_AP";
         ShowInTaskbar = false;
         StartPosition = FormStartPosition.CenterParent;
-        Text = "Статистика — АИС «Университет»";
+        Text = "Статистика — " + AppInfo_AP.UniversityDisplayName;
         AcceptButton = buttonStatisticsOpenChart_AP;
         CancelButton = buttonStatisticsClose_AP;
     }
@@ -223,7 +223,7 @@ public sealed class StatisticsForm_AP : Form
         var title = new Label
         {
             Name = "labelStatisticsTitle_AP",
-            Text = "Статистика университета",
+            Text = "Статистика " + AppInfo_AP.UniversityShortName + " (" + AppInfo_AP.EnglishName + ")",
             ForeColor = Color.White,
             Font = ThemePalette_AP.CreateFont(18F, FontStyle.Bold),
             AutoSize = true,

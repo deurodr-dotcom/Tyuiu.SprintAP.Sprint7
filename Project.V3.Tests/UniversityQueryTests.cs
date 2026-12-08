@@ -38,10 +38,23 @@ public sealed class UniversityQueryTests
         var professors = _service.QueryTeachers(position: "Профессор");
         var csProfessors = _service.QueryTeachers(departmentCode: "CS", position: "Профессор");
 
-        Assert.AreEqual(5, cs.Count);
-        Assert.AreEqual(3, professors.Count);
-        Assert.AreEqual(1, csProfessors.Count);
+        Assert.AreEqual(6, cs.Count);
+        Assert.AreEqual(4, professors.Count);
+        Assert.AreEqual(2, csProfessors.Count);
         Assert.AreEqual("Иванов Иван Иванович", csProfessors[0].FullName);
+    }
+
+    [TestMethod]
+    public void QueryTeachers_ContainsPryakhinaElenaNikolaevna()
+    {
+        var teacher = _service.QueryTeachers(search: "Пряхина").Single();
+
+        Assert.AreEqual(13, teacher.Number);
+        Assert.AreEqual("Пряхина Елена Николаевна", teacher.FullName);
+        Assert.AreEqual("Профессор", teacher.Position);
+        Assert.AreEqual("Кафедра информационных систем", teacher.DepartmentName);
+        Assert.AreEqual("Проектирование информационных систем", teacher.SubjectTitle);
+        Assert.AreEqual("305", teacher.RoomNumber);
     }
 
     [TestMethod]
@@ -103,7 +116,7 @@ public sealed class UniversityQueryTests
 
         Assert.AreEqual("CS", cs.Code);
         Assert.AreEqual("Иванов Иван Иванович", cs.HeadTeacherName);
-        Assert.AreEqual(5, cs.TeacherCount);
+        Assert.AreEqual(6, cs.TeacherCount);
     }
 
     [TestMethod]
@@ -111,9 +124,11 @@ public sealed class UniversityQueryTests
     {
         var rooms = _service.QueryRooms(sortField: RoomSortField.TeacherCount, ascending: false);
         var room203 = rooms.Single(room => room.Number == "203");
+        var room305 = rooms.Single(room => room.Number == "305");
 
-        Assert.AreEqual(2, rooms[0].TeacherCount);
+        Assert.AreEqual(3, rooms[0].TeacherCount);
         Assert.AreEqual(2, room203.TeacherCount);
+        Assert.AreEqual(3, room305.TeacherCount);
     }
 
     [TestMethod]
