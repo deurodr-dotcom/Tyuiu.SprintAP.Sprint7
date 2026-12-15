@@ -11,7 +11,7 @@ internal static class AppInfo_AP
     internal const string StudentGroup = "ИБКСб-26-1";
     internal const string UniversityFullName = "ФГБОУ ВО «Тюменский индустриальный университет»";
     internal const string UniversityDisplayName = "Тюменский индустриальный университет (ТИУ)";
-    internal const string ProductName = "АИС «Тюменский индустриальный университет»";
-    internal const string ProductNameWithBrand = "АИС «Тюменский индустриальный университет» (ТИУ)";
+    internal const string ProductName = "Тюменский индустриальный университет";
+    internal const string ProductNameWithBrand = "Тюменский индустриальный университет (ТИУ)";
     internal const string WindowTitle = ProductNameWithBrand + " — Tyuiu.SprintAP.Sprint7";
 }

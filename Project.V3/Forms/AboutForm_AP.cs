@@ -79,7 +79,7 @@ public sealed class AboutForm_AP : Form
         }
 
         labelAboutProduct_AP = CreateInfoLabel("labelAboutProduct_AP", "Наименование",
-            AppInfo_AP.ProductNameWithBrand + "\r\n" + AppInfo_AP.UniversityFullName + "\r\n" + AppInfo_AP.InstituteName + "\r\n" + AppInfo_AP.UniversityAddress);
+            AppInfo_AP.UniversityFullName + "\r\n" + AppInfo_AP.InstituteName + "\r\n" + AppInfo_AP.UniversityAddress);
         labelAboutVersion_AP = CreateInfoLabel("labelAboutVersion_AP", "Версия и вариант",
             "1.0.0 · Вариант 3");
         labelAboutDescription_AP = CreateInfoLabel("labelAboutDescription_AP", "Назначение",
