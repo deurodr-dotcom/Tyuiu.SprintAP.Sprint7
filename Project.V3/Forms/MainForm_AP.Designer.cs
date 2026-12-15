@@ -531,7 +531,7 @@ partial class MainForm_AP
         {
             Name = "labelHeaderSubtitle_AP",
             Dock = DockStyle.Fill,
-            Text = AppInfo_AP.EnglishName + " · преподаватели · дисциплины · кафедры · аудитории",
+            Text = AppInfo_AP.UniversityShortName + " · преподаватели · дисциплины · кафедры · аудитории",
             ForeColor = Color.FromArgb(194, 214, 238),
             Font = ThemePalette_AP.CreateFont(9F),
             TextAlign = ContentAlignment.TopLeft,

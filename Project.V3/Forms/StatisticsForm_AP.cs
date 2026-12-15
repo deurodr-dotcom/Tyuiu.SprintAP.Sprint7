@@ -223,7 +223,7 @@ public sealed class StatisticsForm_AP : Form
         var title = new Label
         {
             Name = "labelStatisticsTitle_AP",
-            Text = "Статистика " + AppInfo_AP.UniversityShortName + " (" + AppInfo_AP.EnglishName + ")",
+            Text = "Статистика " + AppInfo_AP.UniversityShortName,
             ForeColor = Color.White,
             Font = ThemePalette_AP.CreateFont(18F, FontStyle.Bold),
             AutoSize = true,

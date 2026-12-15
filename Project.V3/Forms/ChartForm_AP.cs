@@ -316,7 +316,7 @@ public sealed class ChartForm_AP : Form
         var subtitle = new Label
         {
             Name = "labelChartSubtitle_AP",
-            Text = "Сравнение категорий по величине · " + AppInfo_AP.EnglishName,
+            Text = "Сравнение категорий по величине",
             ForeColor = Color.FromArgb(194, 214, 238),
             Font = ThemePalette_AP.CreateFont(9F),
             AutoSize = true,

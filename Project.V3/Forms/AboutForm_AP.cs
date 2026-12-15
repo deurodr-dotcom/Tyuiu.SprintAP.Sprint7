@@ -39,7 +39,7 @@ public sealed class AboutForm_AP : Form
         var labelSubtitle = new Label
         {
             Name = "labelAboutHeaderSubtitle_AP",
-            Text = AppInfo_AP.EnglishName + " · Desktop-приложение для учёта преподавателей, дисциплин, кафедр и аудиторий",
+            Text = "Desktop-приложение для учёта преподавателей, дисциплин, кафедр и аудиторий",
             ForeColor = Color.FromArgb(194, 214, 238),
             Font = ThemePalette_AP.CreateFont(9.5F),
             AutoSize = true,
@@ -79,9 +79,9 @@ public sealed class AboutForm_AP : Form
         }
 
         labelAboutProduct_AP = CreateInfoLabel("labelAboutProduct_AP", "Наименование",
-            AppInfo_AP.ProductNameWithBrand + "\r\n" + AppInfo_AP.InstituteName + "\r\n" + AppInfo_AP.UniversityAddress);
+            AppInfo_AP.ProductNameWithBrand + "\r\n" + AppInfo_AP.UniversityFullName + "\r\n" + AppInfo_AP.InstituteName + "\r\n" + AppInfo_AP.UniversityAddress);
         labelAboutVersion_AP = CreateInfoLabel("labelAboutVersion_AP", "Версия и вариант",
-            "1.0.0 · Вариант 3 · " + AppInfo_AP.EnglishName);
+            "1.0.0 · Вариант 3");
         labelAboutDescription_AP = CreateInfoLabel("labelAboutDescription_AP", "Назначение",
             "Учёт преподавателей, учебных дисциплин, кафедр и аудиторий. Ввод, поиск, фильтрация, сортировка, статистика и диаграммы.");
         labelAboutDeveloper_AP = CreateInfoLabel("labelAboutDeveloper_AP", "Учебный проект",
