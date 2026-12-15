@@ -53,7 +53,7 @@ public sealed class UniversityCsvRepositoryTests
 
         var teacher = loaded.Teachers.Single(item => item.Number == 1);
         Assert.AreEqual("Иванов Иван Иванович", teacher.FullName);
-        Assert.AreEqual("г. Москва, ул. Ленина, д. 10, кв. 4", teacher.Address);
+        Assert.AreEqual("г. Тюмень, ул. Ленина, д. 10, кв. 4", teacher.Address);
         Assert.AreEqual("CS", teacher.DepartmentCode);
 
         var department = loaded.Departments.Single(item => item.Code == "CS");
@@ -91,7 +91,7 @@ public sealed class UniversityCsvRepositoryTests
         repository.Save(_directory, DemoDataFactory.Create());
         File.WriteAllText(
             Path.Combine(_directory, UniversityCsvRepository.RoomsFileName),
-            "Number;Building;Capacity\r\n101;Главный корпус;много\r\n");
+            "Number;Building;Capacity\r\n101;Корпус № 1, ул. Володарского, 38;много\r\n");
 
         var exception = TestAssertions.Throws<DataFileException>(() =>
             repository.Load(_directory));

@@ -79,13 +79,13 @@ public sealed class AboutForm_AP : Form
         }
 
         labelAboutProduct_AP = CreateInfoLabel("labelAboutProduct_AP", "Наименование",
-            AppInfo_AP.ProductNameWithBrand);
+            AppInfo_AP.ProductNameWithBrand + "\r\n" + AppInfo_AP.InstituteName + "\r\n" + AppInfo_AP.UniversityAddress);
         labelAboutVersion_AP = CreateInfoLabel("labelAboutVersion_AP", "Версия и вариант",
             "1.0.0 · Вариант 3 · " + AppInfo_AP.EnglishName);
         labelAboutDescription_AP = CreateInfoLabel("labelAboutDescription_AP", "Назначение",
             "Учёт преподавателей, учебных дисциплин, кафедр и аудиторий. Ввод, поиск, фильтрация, сортировка, статистика и диаграммы.");
         labelAboutDeveloper_AP = CreateInfoLabel("labelAboutDeveloper_AP", "Учебный проект",
-            "Tyuiu.SprintAP.Sprint7 · проект Project.V3");
+            "Tyuiu.SprintAP.Sprint7 · проект Project.V3\r\nВыполнил: " + AppInfo_AP.StudentName + " · группа " + AppInfo_AP.StudentGroup);
         labelAboutSupervisor_AP = CreateInfoLabel("labelAboutSupervisor_AP", "Руководитель",
             "Пряхина Елена Николаевна");
         labelAboutTech_AP = CreateInfoLabel("labelAboutTech_AP", "Технологии",
@@ -149,7 +149,7 @@ public sealed class AboutForm_AP : Form
         AutoScaleDimensions = new SizeF(96F, 96F);
         AutoScaleMode = AutoScaleMode.Dpi;
         BackColor = ThemePalette_AP.WindowBackground;
-        ClientSize = new Size(680, 660);
+        ClientSize = new Size(680, 720);
         Controls.Add(body);
         Controls.Add(header);
         Font = ThemePalette_AP.CreateFont(9F);

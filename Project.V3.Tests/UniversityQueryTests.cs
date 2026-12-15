@@ -27,7 +27,7 @@ public sealed class UniversityQueryTests
     [TestMethod]
     public void QueryTeachers_SearchMatchesAddressAndSubject()
     {
-        Assert.AreEqual(1, _service.QueryTeachers(search: "Тверская").Count);
+        Assert.AreEqual(1, _service.QueryTeachers(search: "Широтная").Count);
         Assert.AreEqual(2, _service.QueryTeachers(search: "Базы данных").Count);
     }
 
@@ -52,7 +52,7 @@ public sealed class UniversityQueryTests
         Assert.AreEqual(13, teacher.Number);
         Assert.AreEqual("Пряхина Елена Николаевна", teacher.FullName);
         Assert.AreEqual("Профессор", teacher.Position);
-        Assert.AreEqual("Кафедра информационных систем", teacher.DepartmentName);
+        Assert.AreEqual("Кафедра кибернетических систем", teacher.DepartmentName);
         Assert.AreEqual("Проектирование информационных систем", teacher.SubjectTitle);
         Assert.AreEqual("305", teacher.RoomNumber);
     }
@@ -83,10 +83,10 @@ public sealed class UniversityQueryTests
         var result = _service.QueryTeachers(search: "Иванов");
         var teacher = result.Single();
 
-        Assert.AreEqual("Кафедра информационных систем", teacher.DepartmentName);
+        Assert.AreEqual("Кафедра кибернетических систем", teacher.DepartmentName);
         Assert.AreEqual("Программирование", teacher.SubjectTitle);
         Assert.AreEqual("Экзамен", teacher.ControlType);
-        Assert.AreEqual("Главный корпус", teacher.RoomBuilding);
+        Assert.AreEqual("Корпус № 1, ул. Володарского, 38", teacher.RoomBuilding);
     }
 
     [TestMethod]
@@ -112,7 +112,7 @@ public sealed class UniversityQueryTests
     [TestMethod]
     public void QueryDepartments_ComputesHeadAndTeacherCount()
     {
-        var cs = _service.QueryDepartments(search: "информационных").Single();
+        var cs = _service.QueryDepartments(search: "кибернетических").Single();
 
         Assert.AreEqual("CS", cs.Code);
         Assert.AreEqual("Иванов Иван Иванович", cs.HeadTeacherName);
@@ -134,7 +134,7 @@ public sealed class UniversityQueryTests
     [TestMethod]
     public void QueryRooms_SearchMatchesBuilding()
     {
-        var result = _service.QueryRooms(search: "Лабораторный");
+        var result = _service.QueryRooms(search: "50 лет Октября");
 
         Assert.AreEqual(2, result.Count);
     }

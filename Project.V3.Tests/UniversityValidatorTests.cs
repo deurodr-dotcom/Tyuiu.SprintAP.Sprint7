@@ -115,7 +115,7 @@ public sealed class UniversityValidatorTests
         {
             Number = 1,
             FullName = "  Иванов Иван Иванович ",
-            Address = " Москва ",
+            Address = " Тюмень ",
             Position = " Доцент ",
             DepartmentCode = " CS ",
             SubjectCode = " CS101 ",
@@ -123,7 +123,7 @@ public sealed class UniversityValidatorTests
         });
 
         Assert.AreEqual("Иванов Иван Иванович", teacher.FullName);
-        Assert.AreEqual("Москва", teacher.Address);
+        Assert.AreEqual("Тюмень", teacher.Address);
         Assert.AreEqual("CS101", teacher.SubjectCode);
     }
 }

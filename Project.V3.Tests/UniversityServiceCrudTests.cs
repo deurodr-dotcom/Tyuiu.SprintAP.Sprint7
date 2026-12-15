@@ -21,7 +21,7 @@ public sealed class UniversityServiceCrudTests
         var teacher = new Teacher
         {
             FullName = "  Тестов Тест Тестович ",
-            Address = "  г. Москва, ул. Тестовая, д. 1 ",
+            Address = "  г. Тюмень, ул. Тестовая, д. 1 ",
             Position = " Ассистент ",
             DepartmentCode = " CS ",
             SubjectCode = " CS101 ",

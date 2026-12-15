@@ -422,7 +422,7 @@ partial class MainForm_AP
             "Обновить таблицы и справочники (F5)");
         toolStripSeparatorReports_AP = new ToolStripSeparator { Name = "toolStripSeparatorReports_AP" };
         toolStripButtonStatistics_AP = CreateToolStripButton("toolStripButtonStatistics_AP", "Статистика",
-            "Открыть сводную статистику ТюмИУ (Ctrl+1)");
+            "Открыть сводную статистику ТИУ (Ctrl+1)");
         toolStripButtonChart_AP = CreateToolStripButton("toolStripButtonChart_AP", "Диаграмма",
             "Открыть гистограмму распределения данных (Ctrl+2)");
         toolStripButtonGuide_AP = CreateToolStripButton("toolStripButtonGuide_AP", "Справка",

@@ -62,7 +62,7 @@ public sealed class AnalyticsTests
             ChartMetric.TeachersByDepartment);
 
         Assert.AreEqual(4, series.Count);
-        Assert.AreEqual("Кафедра информационных систем", series[0].Label);
+        Assert.AreEqual("Кафедра кибернетических систем", series[0].Label);
         Assert.AreEqual(6, series[0].Value, 0.001);
     }
 

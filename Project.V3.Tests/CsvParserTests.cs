@@ -48,7 +48,7 @@ public sealed class CsvParserTests
     public void Escape_QuotesWhenValueContainsDelimiterOrQuotes()
     {
         Assert.AreEqual("обычное значение", CsvWriter.Escape("обычное значение", ';'));
-        Assert.AreEqual("\"Москва, ул. Мира\"", CsvWriter.Escape("Москва, ул. Мира", ','));
+        Assert.AreEqual("\"Тюмень, ул. Мира\"", CsvWriter.Escape("Тюмень, ул. Мира", ','));
         Assert.AreEqual("\"Он сказал \"\"да\"\"\"", CsvWriter.Escape("Он сказал \"да\"", ';'));
     }
 }

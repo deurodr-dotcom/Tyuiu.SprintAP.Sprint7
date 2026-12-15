@@ -9,10 +9,10 @@ public static class DemoDataFactory
     {
         Departments = new List<Department>
         {
-            new() { Code = "CS", Name = "Кафедра информационных систем", HeadTeacherNumber = 1 },
-            new() { Code = "MATH", Name = "Кафедра высшей математики", HeadTeacherNumber = 3 },
+            new() { Code = "CS", Name = "Кафедра кибернетических систем", HeadTeacherNumber = 1 },
+            new() { Code = "MATH", Name = "Кафедра бизнес-информатики и математики", HeadTeacherNumber = 3 },
             new() { Code = "LANG", Name = "Кафедра иностранных языков", HeadTeacherNumber = 5 },
-            new() { Code = "ECON", Name = "Кафедра экономики", HeadTeacherNumber = 7 }
+            new() { Code = "ECON", Name = "Кафедра экономики и организации производства", HeadTeacherNumber = 7 }
         },
         Subjects = new List<Subject>
         {
@@ -27,87 +27,87 @@ public static class DemoDataFactory
         },
         Rooms = new List<Room>
         {
-            new() { Number = "101", Building = "Главный корпус", Capacity = 30 },
-            new() { Number = "102", Building = "Главный корпус", Capacity = 28 },
-            new() { Number = "112", Building = "Главный корпус", Capacity = 32 },
-            new() { Number = "203", Building = "Учебный корпус № 2", Capacity = 24 },
-            new() { Number = "214", Building = "Учебный корпус № 2", Capacity = 22 },
-            new() { Number = "305", Building = "Учебный корпус № 2", Capacity = 26 },
-            new() { Number = "410", Building = "Лабораторный корпус", Capacity = 20 },
-            new() { Number = "501", Building = "Лабораторный корпус", Capacity = 18 }
+            new() { Number = "101", Building = "Корпус № 1, ул. Володарского, 38", Capacity = 30 },
+            new() { Number = "102", Building = "Корпус № 1, ул. Володарского, 38", Capacity = 28 },
+            new() { Number = "112", Building = "Корпус № 1, ул. Володарского, 38", Capacity = 32 },
+            new() { Number = "203", Building = "Корпус, ул. Мельникайте, 70", Capacity = 24 },
+            new() { Number = "214", Building = "Корпус, ул. Мельникайте, 70", Capacity = 22 },
+            new() { Number = "305", Building = "Корпус, ул. Мельникайте, 70", Capacity = 26 },
+            new() { Number = "410", Building = "Корпус № 3, ул. 50 лет Октября, 38", Capacity = 20 },
+            new() { Number = "501", Building = "Корпус № 3, ул. 50 лет Октября, 38", Capacity = 18 }
         },
         Teachers = new List<Teacher>
         {
             new()
             {
                 Number = 1, FullName = "Иванов Иван Иванович",
-                Address = "г. Москва, ул. Ленина, д. 10, кв. 4", Position = "Профессор",
+                Address = "г. Тюмень, ул. Ленина, д. 10, кв. 4", Position = "Профессор",
                 DepartmentCode = "CS", SubjectCode = "CS101", RoomNumber = "101"
             },
             new()
             {
                 Number = 2, FullName = "Петрова Анна Сергеевна",
-                Address = "г. Москва, ул. Гагарина, д. 5, кв. 12", Position = "Доцент",
+                Address = "г. Тюмень, ул. Республики, д. 5, кв. 12", Position = "Доцент",
                 DepartmentCode = "CS", SubjectCode = "CS201", RoomNumber = "203"
             },
             new()
             {
                 Number = 3, FullName = "Сидоров Михаил Павлович",
-                Address = "г. Москва, пр-т Мира, д. 22, кв. 8", Position = "Профессор",
+                Address = "г. Тюмень, ул. Мельникайте, д. 22, кв. 8", Position = "Профессор",
                 DepartmentCode = "MATH", SubjectCode = "MATH101", RoomNumber = "410"
             },
             new()
             {
                 Number = 4, FullName = "Кузнецова Ольга Викторовна",
-                Address = "г. Москва, ул. Чехова, д. 7, кв. 3", Position = "Доцент",
+                Address = "г. Тюмень, ул. Герцена, д. 7, кв. 3", Position = "Доцент",
                 DepartmentCode = "MATH", SubjectCode = "MATH201", RoomNumber = "102"
             },
             new()
             {
                 Number = 5, FullName = "Смирнов Алексей Николаевич",
-                Address = "г. Москва, ул. Пушкина, д. 14, кв. 21", Position = "Старший преподаватель",
+                Address = "г. Тюмень, ул. Пермякова, д. 14, кв. 21", Position = "Старший преподаватель",
                 DepartmentCode = "LANG", SubjectCode = "LANG101", RoomNumber = "112"
             },
             new()
             {
                 Number = 6, FullName = "Волкова Мария Дмитриевна",
-                Address = "г. Москва, ул. Тверская, д. 8, кв. 15", Position = "Доцент",
+                Address = "г. Тюмень, ул. Широтная, д. 8, кв. 15", Position = "Доцент",
                 DepartmentCode = "CS", SubjectCode = "CS301", RoomNumber = "305"
             },
             new()
             {
                 Number = 7, FullName = "Морозов Сергей Александрович",
-                Address = "г. Москва, ул. Садовая, д. 3, кв. 7", Position = "Профессор",
+                Address = "г. Тюмень, ул. 50 лет Октября, д. 3, кв. 7", Position = "Профессор",
                 DepartmentCode = "ECON", SubjectCode = "ECON101", RoomNumber = "214"
             },
             new()
             {
                 Number = 8, FullName = "Новикова Елена Андреевна",
-                Address = "г. Москва, ул. Лесная, д. 12, кв. 9", Position = "Преподаватель",
+                Address = "г. Тюмень, ул. Холодильная, д. 12, кв. 9", Position = "Преподаватель",
                 DepartmentCode = "CS", SubjectCode = "CS401", RoomNumber = "501"
             },
             new()
             {
                 Number = 9, FullName = "Фёдоров Павел Олегович",
-                Address = "г. Москва, ул. Космонавтов, д. 18, кв. 2", Position = "Ассистент",
+                Address = "г. Тюмень, ул. Профсоюзная, д. 18, кв. 2", Position = "Ассистент",
                 DepartmentCode = "MATH", SubjectCode = "MATH201", RoomNumber = "305"
             },
             new()
             {
                 Number = 10, FullName = "Романова Ирина Викторовна",
-                Address = "г. Москва, ул. Арбат, д. 26, кв. 6", Position = "Старший преподаватель",
+                Address = "г. Тюмень, ул. Орджоникидзе, д. 26, кв. 6", Position = "Старший преподаватель",
                 DepartmentCode = "LANG", SubjectCode = "LANG101", RoomNumber = "203"
             },
             new()
             {
                 Number = 11, FullName = "Григорьев Денис Сергеевич",
-                Address = "г. Москва, ул. Новая, д. 4, кв. 11", Position = "Доцент",
+                Address = "г. Тюмень, ул. Харьковская, д. 4, кв. 11", Position = "Доцент",
                 DepartmentCode = "CS", SubjectCode = "CS201", RoomNumber = "410"
             },
             new()
             {
                 Number = 12, FullName = "Захарова Анна Павловна",
-                Address = "г. Москва, ул. Юбилейная, д. 9, кв. 5", Position = "Преподаватель",
+                Address = "г. Тюмень, ул. Луначарского, д. 9, кв. 5", Position = "Преподаватель",
                 DepartmentCode = "ECON", SubjectCode = "ECON101", RoomNumber = "112"
             },
             new()
